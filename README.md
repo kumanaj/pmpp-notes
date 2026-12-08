@@ -1,2 +1,2 @@
-# pmpp-notes
-Programming Massively Parallel Processors Book Notes
+# PMPP Notes
+Programming Massively Parallel Processors 4th Edition Book Notes
